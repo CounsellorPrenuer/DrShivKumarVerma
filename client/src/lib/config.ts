@@ -1,0 +1,9 @@
+export const PROJECT_ID = "drshivkumarverma";
+export const SANITY_PROJECT_ID = "9ee8eb4r";
+export const SANITY_DATASET = "production";
+export const SANITY_STUDIO_HOST = "drshivkumarverma";
+export const GITHUB_PAGES_REPO_NAME = "DrShivKumarVerma";
+export const SITE_BASE = "/DrShivKumarVerma";
+export const WORKER_URL = "https://multi-tenant-platform.gauravgoodreads.workers.dev";
+export const CONTACT_EMAIL = "shiviitr2003@gmail.com";
+export const CONTACT_PHONE = "+91 8437041446";
